@@ -4,7 +4,7 @@ Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_i
 Tags: contact form 7, spam, captcha
 Requires at least: 4.7
 Requires PHP: 7.0
-Tested up to: 6.0
+Tested up to: 5.9.1
 Stable tag: trunk
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -101,6 +101,10 @@ If the styling does not look right, you may need to clear your browser cache. If
 3. Pro version settings page
 
 == Changelog ==
+= 3.2.6 [09/01/2022] =
+* Fixed issue where validation errors were not showing due to the Contact Form 7 version 5.6 update
+* Removed localized language files in favor of using translate.wordpress.org
+
 = 3.2.5 [03/08/2022] =
 * Fixed iPhone bug where icon would not show focus state when touched
 * Removed some unused styling to help reduce the stylesheet file size

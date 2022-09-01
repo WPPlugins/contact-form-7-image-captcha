@@ -3,7 +3,7 @@
  * Plugin Name:       Contact Form 7 Image Captcha
  * Plugin URI:        https://wordpress.org/plugins/contact-form-7-image-captcha/
  * Description:       Add a simple image captcha and Honeypot to contact form 7
- * Version:           3.2.5
+ * Version:           3.2.6
  * Author:            KC Computing
  * Author URI:        https://profiles.wordpress.org/ktc_88
  * License:           GNU General Public License v2
@@ -11,12 +11,7 @@
  * Text Domain:       contact-form-7-image-captcha
  */
 
-/*
- * RESOURCE HELP
- * https://stackoverflow.com/questions/17541614/use-thumbnail-image-instead-of-radio-button
- * https://jsbin.com/pafifi/1/edit?html,css,output
- * https://jsbin.com/nenarugiwe/1/edit?html,css,output
- */
+
 
 
 /**
@@ -30,15 +25,6 @@ function cf7ic_plugin_action_links( $links ) {
         ),
         $links
     );
-}
-
-
-/**
- * Load Textdomains
- */
-add_action('plugins_loaded', 'cf7ic_load_textdomain');
-function cf7ic_load_textdomain() {
-    load_plugin_textdomain( 'contact-form-7-image-captcha', false, dirname( plugin_basename(__FILE__) ) . '/lang' );
 }
 
 
@@ -119,7 +105,7 @@ function call_cf7ic( $tag ) {
         <input type="text" name="kc_honeypot">
     </span>';
 
-    return '<span class="wpcf7-form-control-wrap kc_captcha"><span class="wpcf7-form-control wpcf7-radio">'.$output.'</span></span>';
+    return '<span class="wpcf7-form-control-wrap kc_captcha" data-name="kc_captcha"><span class="wpcf7-form-control wpcf7-radio">'.$output.'</span></span>';
 }
 
 
@@ -140,11 +126,13 @@ function cf7ic_check_if_spam( $result, $tag ) {
 
         if(!empty($kc_val1) && $kc_val1 != 'kc_human' ) {
             $tag->name = "kc_captcha";
-            $result->invalidate( $tag, __('Please select the correct icon.', 'contact-form-7-image-captcha') );
+            $error = __('Please select the correct icon.', 'contact-form-7-image-captcha');
+            $result->invalidate( $tag, $error );
         }
         if(empty($kc_val1) ) {
             $tag->name = "kc_captcha";
-            $result->invalidate( $tag, __('Please select an icon.', 'contact-form-7-image-captcha') );
+            $error = __('Please select an icon.', 'contact-form-7-image-captcha');
+            $result->invalidate( $tag, $error );
         }
         if(!empty($kc_val2) ) {
             $tag->name = "kc_captcha";
@@ -154,6 +142,7 @@ function cf7ic_check_if_spam( $result, $tag ) {
     return $result;
 }
 add_filter('wpcf7_validate','cf7ic_check_if_spam', 99, 2); // If "Contact Form 7 – Conditional Fields" plugin is installed and active
+
 
 
 // Add Contact Form Tag Generator Button
