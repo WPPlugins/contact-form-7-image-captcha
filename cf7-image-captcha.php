@@ -3,7 +3,7 @@
  * Plugin Name:       Contact Form 7 Image Captcha
  * Plugin URI:        https://wordpress.org/plugins/contact-form-7-image-captcha/
  * Description:       Add a simple image captcha and Honeypot to contact form 7
- * Version:           3.2.6
+ * Version:           3.3.0
  * Author:            KC Computing
  * Author URI:        https://profiles.wordpress.org/ktc_88
  * License:           GNU General Public License v2
@@ -26,6 +26,16 @@ function cf7ic_plugin_action_links( $links ) {
         $links
     );
 }
+
+
+/**
+ * Load Textdomains
+ */
+add_action('plugins_loaded', 'cf7ic_load_textdomain');
+function cf7ic_load_textdomain() {
+    load_plugin_textdomain( 'contact-form-7-image-captcha', false, dirname( plugin_basename(__FILE__) ) . '/lang' );
+}
+
 
 
 /**
@@ -82,9 +92,11 @@ function call_cf7ic( $tag ) {
 
     if($toggle == 'toggle') {
         $style = 'style="display: none;"';
-        add_action('wp_footer', 'cf7ic_toggle');            
+        add_action('wp_footer', 'cf7ic_toggle');
+        $toggle_class = ' cf7ic-toggle';
     } else { 
         $style = '';
+        $toggle_class = '';
     }
 
     $output = ' 
@@ -105,7 +117,7 @@ function call_cf7ic( $tag ) {
         <input type="text" name="kc_honeypot">
     </span>';
 
-    return '<span class="wpcf7-form-control-wrap kc_captcha" data-name="kc_captcha"><span class="wpcf7-form-control wpcf7-radio">'.$output.'</span></span>';
+    return '<span class="wpcf7-form-control-wrap kc_captcha'.$toggle_class.'" data-name="kc_captcha"><span class="wpcf7-form-control wpcf7-radio">'.$output.'</span></span>';
 }
 
 
@@ -173,17 +185,19 @@ function cf7ic_tag_generator( $contact_form, $args = '' ) {
 
 function cf7ic_toggle(){
     echo '<script type="text/javascript">
-        jQuery(document).ready(function(){
-            jQuery("body").on("focus", "form.wpcf7-form", function(){ 
-                jQuery(this).find(".captcha-image").show();
-            });
-        })
+        document.addEventListener("focusin", cf7ic_display);
 
-        document.addEventListener( "wpcf7submit", function( event ) {
-            if(jQuery(".wpcf7-mail-sent-ok").length) {
-                jQuery(this).find(".captcha-image").hide();
-                jQuery(":focus").blur()
+        function cf7ic_display(event){
+            if(event.target.form.querySelector(".cf7ic-toggle")) {
+                event.target.form.querySelector(".captcha-image").style.display = "block";
+                document.removeEventListener("focusin", cf7ic_display);
             }
+        }
+
+        document.addEventListener( "wpcf7mailsent", function( event ) {
+            event.target.querySelector(".captcha-image").style.display = "none";
+            document.activeElement.blur();
+            document.addEventListener("focusin", cf7ic_display);
         }, false );
     </script>';
 };
