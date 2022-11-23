@@ -101,6 +101,10 @@ If the styling does not look right, you may need to clear your browser cache. If
 3. Pro version settings page
 
 == Changelog ==
+= 3.3.1 [11/16/2022] =
+* Fixed SVG validation error
+* Fixed an issue with the toggle only working on one form on a page
+
 = 3.3.0 [11/15/2022] =
 * No more jQuery! Changed jQuery toggle function to JavaScript
 * Re-added localized language files due to issues with translate.wordpress.org working correctly
