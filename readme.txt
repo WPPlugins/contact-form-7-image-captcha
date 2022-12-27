@@ -101,6 +101,9 @@ If the styling does not look right, you may need to clear your browser cache. If
 3. Pro version settings page
 
 == Changelog ==
+= 3.3.2 [11/23/2022] =
+* Added Finnish translation
+
 = 3.3.1 [11/16/2022] =
 * Fixed SVG validation error
 * Fixed an issue with the toggle only working on one form on a page
