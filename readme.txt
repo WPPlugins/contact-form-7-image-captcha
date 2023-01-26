@@ -101,6 +101,9 @@ If the styling does not look right, you may need to clear your browser cache. If
 3. Pro version settings page
 
 == Changelog ==
+= 3.3.3 [12/27/2022] =
+* Updated the name of the languages folder to correct issues with translations not working on some sites.
+
 = 3.3.2 [11/23/2022] =
 * Added Finnish translation
 
