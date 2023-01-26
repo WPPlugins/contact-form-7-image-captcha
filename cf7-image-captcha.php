@@ -3,7 +3,7 @@
  * Plugin Name:       Contact Form 7 Image Captcha
  * Plugin URI:        https://wordpress.org/plugins/contact-form-7-image-captcha/
  * Description:       Add a simple image captcha and Honeypot to contact form 7
- * Version:           3.3.3
+ * Version:           3.3.4
  * Author:            KC Computing
  * Author URI:        https://profiles.wordpress.org/ktc_88
  * License:           GNU General Public License v2
@@ -52,7 +52,7 @@ function cf7ic_register_style() {
  */
 add_action( 'wpcf7_init', 'add_shortcode_cf7ic' );
 function add_shortcode_cf7ic() {
-    wpcf7_add_form_tag( 'cf7ic', 'call_cf7ic', true );
+    wpcf7_add_form_tag( 'cf7ic', 'call_cf7ic');
 }
 
 

@@ -4,7 +4,7 @@ Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_i
 Tags: contact form 7, spam, captcha
 Requires at least: 4.7
 Requires PHP: 7.0
-Tested up to: 6.1
+Tested up to: 6.1.1
 Stable tag: trunk
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -101,6 +101,9 @@ If the styling does not look right, you may need to clear your browser cache. If
 3. Pro version settings page
 
 == Changelog ==
+= 3.3.4 [01/26/2023] =
+* Fixed bug introduced by Contact Form 7 version 5.7.3 which prevented the CAPTCHA from rendering. Thanks @patrick1994 for providing the fix.
+
 = 3.3.3 [12/27/2022] =
 * Updated the name of the languages folder to correct issues with translations not working on some sites.
 
