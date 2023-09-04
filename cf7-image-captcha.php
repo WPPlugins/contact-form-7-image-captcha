@@ -1,14 +1,15 @@
 <?php
 /**
- * Plugin Name:       Contact Form 7 Image Captcha
- * Plugin URI:        https://wordpress.org/plugins/contact-form-7-image-captcha/
- * Description:       Add a simple image captcha and Honeypot to contact form 7
- * Version:           3.3.4
- * Author:            KC Computing
- * Author URI:        https://profiles.wordpress.org/ktc_88
- * License:           GNU General Public License v2
- * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain:       contact-form-7-image-captcha
+ * Plugin Name:  Contact Form 7 Image Captcha
+ * Plugin URI:   https://wordpress.org/plugins/contact-form-7-image-captcha/
+ * Description:  Add a simple image captcha and Honeypot to contact form 7
+ * Version:      3.3.5
+ * Author:       KC Computing
+ * Author URI:   https://profiles.wordpress.org/ktc_88
+ * License:      GNU General Public License v2
+ * License URI:  https://www.gnu.org/licenses/gpl-2.0.html
+ * Text Domain:  contact-form-7-image-captcha
+ * Domain Path:  /languages
  */
 
 
@@ -31,7 +32,7 @@ function cf7ic_plugin_action_links( $links ) {
 /**
  * Load Textdomains
  */
-add_action('plugins_loaded', 'cf7ic_load_textdomain');
+add_action('init', 'cf7ic_load_textdomain');
 function cf7ic_load_textdomain() {
     load_plugin_textdomain( 'contact-form-7-image-captcha', false, dirname( plugin_basename(__FILE__) ) . '/languages' );
 }

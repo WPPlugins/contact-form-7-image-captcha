@@ -4,7 +4,7 @@ Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_i
 Tags: contact form 7, spam, captcha
 Requires at least: 4.7
 Requires PHP: 7.0
-Tested up to: 6.1.1
+Tested up to: 6.3
 Stable tag: trunk
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -17,6 +17,8 @@ Add an SVG image captcha and honeypot to your contact form 7 form. This CAPTCHA 
 
 = Directions [PLEASE READ] =
 Add the shortcode [cf7ic] to the form editor where you want the captcha to appear.
+
+If the CAPTCHA appears in the wrong language, you will need to change the language of your contact form itself, this can be done either by using a plugin or by re-creating the form while your primary language is set in your sites settings.
 
 You can hide the CAPTCHA until a user interacts with the form, by adding "toggle" to the shortcode.
 `[cf7ic "toggle"]`
@@ -72,6 +74,10 @@ Check out our <a href="https://kccomputing.net/downloads/contact-form-7-image-ca
 
 == Frequently Asked Questions ==
 
+= Why is the image CAPTCHA showing the wrong language? =
+
+Contact Form 7 sets your form language based upon your sites language settings. If you created your form when it was set to English, then the CAPTCHA will appear in English, this can be corrected by re-creating the form while your primary language is set in your sites settings, or you can try using a plugin like Contact Form 7 Multilingual or Contact Form 7 Polylang extension.
+
 = How do you add the image CAPTCHA to the forms? =
 
 Simply add this shortcode `[cf7ic]` to your contact form
@@ -101,6 +107,9 @@ If the styling does not look right, you may need to clear your browser cache. If
 3. Pro version settings page
 
 == Changelog ==
+= 3.3.5 [01/26/2023] =
+* Added additional changes to the plugin's internationalization settings to fix issues with translations not working correctly on some sites.
+
 = 3.3.4 [01/26/2023] =
 * Fixed bug introduced by Contact Form 7 version 5.7.3 which prevented the CAPTCHA from rendering. Thanks @patrick1994 for providing the fix.
 
