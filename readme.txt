@@ -1,7 +1,6 @@
-=== Contact Form 7 Image Captcha ===
-Contributors: KTC_88
-Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6ZBN6VSE6UM4A
-Tags: contact form 7, spam, captcha
+=== Contact Form 7 Image CAPTCHA - Contact Form 7 Spam Image CAPTCHA GDPR ready ===
+Contributors: hookandhook
+Tags: contact form 7, spam, captcha, gdpr, image captcha
 Requires at least: 4.7
 Requires PHP: 7.0
 Tested up to: 6.3
@@ -9,7 +8,7 @@ Stable tag: trunk
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Adds a clean image captcha to Contact Form 7
+Adds an Image CAPTCHA to Contact Form 7, GDPR ready, perfect plugin when looking for a Contact Form 7 Spam Protection Image CAPTCHA, adds a honeypot
 
 == Description ==
 
@@ -32,10 +31,10 @@ As of version 3.2.0, **Contact Form 7 Conditional Fields** is now fully supporte
 Get even better spam protection with the All-in-one Image CAPTCHA Pro version of this plugin which includes additional options to improve spam protection, options to control the look and style of the CAPTCHA, additional forms support including login screens, gravity forms, WooCommerce, WPForms and more. 
 
 **PRO Demo**
-See the Pro version in action on my <a href="https://kccomputing.net/contact-me/" target="_blank">Contact page</a>. You can also check out my <a href="https://www.youtube.com/channel/UCZznQBUawR-YqPBW8JjXzcw" target="_blank">YouTube channel</a> for instructional videos and demos.
+See the Pro version in action on my <a href="https://wpimagecaptcha.com/contact/" target="_blank">Contact page</a>. You can also check out my <a href="https://www.youtube.com/channel/UCZznQBUawR-YqPBW8JjXzcw" target="_blank">YouTube channel</a> for instructional videos and demos.
 
 
-Check out our <a href="https://kccomputing.net/downloads/contact-form-7-image-captcha-pro/" target="_blank">pro version</a> for more details.
+Check out our <a href="https://wpimagecaptcha.com/downloads/pro-plugin/" target="_blank">pro version</a> for more details.
 
 **PRO Features:**
 
@@ -64,7 +63,7 @@ Check out our <a href="https://kccomputing.net/downloads/contact-form-7-image-ca
 * Change the box from full width to content width
 * jQuery free on the front end
 
-<a href="http://kccomputing.net/downloads/contact-form-7-image-captcha-pro/" target="_blank">Go Pro!</a>
+<a href="https://wpimagecaptcha.com/downloads/pro-plugin/" target="_blank">Go Pro!</a>
 
 == Installation ==
 
@@ -107,6 +106,9 @@ If the styling does not look right, you may need to clear your browser cache. If
 3. Pro version settings page
 
 == Changelog ==
+= 3.3.6 [09/04/2023] =
+* Change URLs to new plugin website and change author etc.
+
 = 3.3.5 [01/26/2023] =
 * Added additional changes to the plugin's internationalization settings to fix issues with translations not working correctly on some sites.
 

@@ -1,11 +1,11 @@
 <?php
 /**
- * Plugin Name:  Contact Form 7 Image Captcha
- * Plugin URI:   https://wordpress.org/plugins/contact-form-7-image-captcha/
- * Description:  Add a simple image captcha and Honeypot to contact form 7
- * Version:      3.3.5
- * Author:       KC Computing
- * Author URI:   https://profiles.wordpress.org/ktc_88
+ * Plugin Name:  Contact Form 7 Image Captcha - GDPR compliant
+ * Plugin URI:   https://wpimagecaptcha.com/
+ * Description:  Add a simple image captcha and honeypot to Contact Form 7
+ * Version:      3.3.6
+ * Author:       WP Image CAPTCHA
+ * Author URI:   https://wpimagecaptcha.com/
  * License:      GNU General Public License v2
  * License URI:  https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:  contact-form-7-image-captcha
@@ -22,7 +22,7 @@ add_filter( 'plugin_action_links_' . plugin_basename( __FILE__ ), 'cf7ic_plugin_
 function cf7ic_plugin_action_links( $links ) {
     return array_merge(
         array(
-            'go-pro' => '<a href="https://kccomputing.net/downloads/contact-form-7-image-captcha-pro/">' . __( 'Go Pro', 'contact-form-7-image-captcha' ) . '</a>'
+            'go-pro' => '<a href="https://wpimagecaptcha.com/downloads/pro-plugin/">' . __( 'Go Pro', 'contact-form-7-image-captcha' ) . '</a>'
         ),
         $links
     );
@@ -171,7 +171,7 @@ function cf7ic_tag_generator( $contact_form, $args = '' ) {
     $args = wp_parse_args( $args, array() ); ?>
     <div class="control-box">
         <fieldset>
-            <legend>Coming soon to <a href="https://kccomputing.net/downloads/contact-form-7-image-captcha-pro/" target="_blank">Contact Form 7 Image Captcha Pro</a>, edit the styling directly from this box.</legend>
+            <legend>Coming soon to <a href="https://wpimagecaptcha.com/downloads/pro-plugin/" target="_blank">Contact Form 7 Image Captcha Pro</a>, edit the styling directly from this box.</legend>
         </fieldset>
     </div>
     <div class="insert-box">
