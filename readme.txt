@@ -1,26 +1,24 @@
-=== Contact Form 7 Image CAPTCHA - Contact Form 7 Spam Image CAPTCHA GDPR ready ===
+=== Contact Form 7 Image CAPTCHA, WPForms Image CAPTCHA, Contact Form 7 Spam Image CAPTCHA, WPForms Spam Image CAPTCHA, GDPR ===
 Contributors: hookandhook
-Tags: contact form 7, spam, captcha, gdpr, image captcha
+Tags: Contact Form 7, Spam, CAPTCHA, GDPR, WPForms
 Requires at least: 4.7
 Requires PHP: 7.0
 Tested up to: 6.3
-Stable tag: trunk
+Stable tag: 3.3.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Adds an Image CAPTCHA to Contact Form 7, GDPR ready, perfect plugin when looking for a Contact Form 7 Spam Protection Image CAPTCHA, adds a honeypot
+Adds an Image CAPTCHA to Contact Form 7 and WPForms, GDPR ready, perfect WPForms or Contact Form 7 Spam Protection Image CAPTCHA, adds a honeypot
 
 == Description ==
 
-Add an SVG image captcha and honeypot to your contact form 7 form. This CAPTCHA is GDPR compliant and becuase the images are inline SVG's, this plugin will not slow down your site with additional header requests like Google's ReCAPTCHA and respects your users privacy.
+Add an SVG image captcha and honeypot to your Contact Form 7 or WPForms form. This CAPTCHA is GDPR compliant and becuase the images are inline SVG's, this plugin will not slow down your site with additional header requests like Google's ReCAPTCHA and respects your users privacy.
 
 = Directions [PLEASE READ] =
-Add the shortcode [cf7ic] to the form editor where you want the captcha to appear.
+Contact Form 7:
+Add the shortcode [cf7ic] to the form editor where you want the CAPTCHA to appear.
 
-If the CAPTCHA appears in the wrong language, you will need to change the language of your contact form itself, this can be done either by using a plugin or by re-creating the form while your primary language is set in your sites settings.
-
-You can hide the CAPTCHA until a user interacts with the form, by adding "toggle" to the shortcode.
-`[cf7ic "toggle"]`
+You can hide the CAPTCHA until a user interacts with the form, by adding "toggle" to the shortcode: [cf7ic "toggle"]
 
 **Like the plugin?**
 **Please consider leaving a review.**
@@ -28,7 +26,7 @@ You can hide the CAPTCHA until a user interacts with the form, by adding "toggle
 As of version 3.2.0, **Contact Form 7 Conditional Fields** is now fully supported! You no longer need to add `[hidden kc_captcha "kc_human"]` to forms that do not include the [cf7ic] shortcode.
 
 == Go Pro! ==
-Get even better spam protection with the All-in-one Image CAPTCHA Pro version of this plugin which includes additional options to improve spam protection, options to control the look and style of the CAPTCHA, additional forms support including login screens, gravity forms, WooCommerce, WPForms and more. 
+Get even better spam protection with the All-in-one Image CAPTCHA Pro version of this plugin which includes additional options to improve spam protection, options to control the look and style of the CAPTCHA and messages, additional forms support including login screens, gravity forms, WooCommerce and more. 
 
 **PRO Demo**
 See the Pro version in action on my <a href="https://wpimagecaptcha.com/contact/" target="_blank">Contact page</a>. You can also check out my <a href="https://www.youtube.com/channel/UCZznQBUawR-YqPBW8JjXzcw" target="_blank">YouTube channel</a> for instructional videos and demos.
@@ -41,7 +39,6 @@ Check out our <a href="https://wpimagecaptcha.com/downloads/pro-plugin/" target=
 * GDPR compliant
 * ADA/a11y/WCAG compliant
 * Gravity Forms support
-* WPForms support
 * WooCommerce support for login, registration and checkout forms (optional)
 * WordPress login/registration form support (optional)
 * Default WordPress comment support
@@ -75,17 +72,19 @@ Check out our <a href="https://wpimagecaptcha.com/downloads/pro-plugin/" target=
 
 = Why is the image CAPTCHA showing the wrong language? =
 
+Please be informed that only our Pro version supports other languages than English.
+
 Contact Form 7 sets your form language based upon your sites language settings. If you created your form when it was set to English, then the CAPTCHA will appear in English, this can be corrected by re-creating the form while your primary language is set in your sites settings, or you can try using a plugin like Contact Form 7 Multilingual or Contact Form 7 Polylang extension.
 
-= How do you add the image CAPTCHA to the forms? =
+= How do you add the image CAPTCHA to the Contact Form 7 forms? =
 
-Simply add this shortcode `[cf7ic]` to your contact form
+Simply add this shortcode [cf7ic] to your contact form.
 
-= How do you use the toggle feature? =
+= How do you use the toggle feature for Contact Form 7? =
 
 To make it so the CAPTCHA only shows when the form is being filled out, add "toggle" to the shortcode `[cf7ic "toggle"]` in your contact form.
 
-= Toggle is not working =
+= Toggle for Contact Form 7 is not working =
 
 The most likely reason the toggle is not working is because the double quotes around the word toggle has been changed to "smart quotes", meaning that they are opening and closing quotation marks and not the verticle lines.
 
@@ -106,6 +105,9 @@ If the styling does not look right, you may need to clear your browser cache. If
 3. Pro version settings page
 
 == Changelog ==
+= 3.3.7 [09/22/2023] =
+* Display WP Admin menu, add WPForms functionality, update languages
+
 = 3.3.6 [09/04/2023] =
 * Change URLs to new plugin website and change author etc.
 
