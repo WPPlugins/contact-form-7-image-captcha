@@ -4,7 +4,7 @@ Tags: Contact Form 7, Spam, CAPTCHA, GDPR, WPForms
 Requires at least: 4.7
 Requires PHP: 7.0
 Tested up to: 6.3
-Stable tag: 3.3.7
+Stable tag: 3.3.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -105,6 +105,9 @@ If the styling does not look right, you may need to clear your browser cache. If
 3. Pro version settings page
 
 == Changelog ==
+= 3.3.8 [09/28/2023] =
+* Add Danish language files
+
 = 3.3.7 [09/22/2023] =
 * Display WP Admin menu, add WPForms functionality, update languages
 

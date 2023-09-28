@@ -3,7 +3,7 @@
  * Plugin Name:  WP Image CAPTCHA
  * Plugin URI:   https://wpimagecaptcha.com/
  * Description:  Adds an image CAPTCHA to your "Contact Form 7" and "WPForms" forms.
- * Version:      3.3.7
+ * Version:      3.3.8
  * Author:       WP Image CAPTCHA
  * Author URI:   https://wpimagecaptcha.com/
  * License:      GNU General Public License v2
@@ -80,8 +80,8 @@ function cf7ic_settings_cb(){ ?>
 
                 <div class="cf7ic-wrapper">
                     <h3><img class="cf7ic-form-icons" src="<?php echo plugin_dir_url(__FILE__); ?>assets/icon-cf7ic.svg" alt="Contact Form 7 icon"> Upgrade to PRO</h3>
-                    <p class="cf7ic-pro-p">&#9733; Get CAPTCHA messages in German, Spanish, Dutch and more!</p>
-                    <img class="cf7ic-example" src="<?php echo plugin_dir_url(__FILE__); ?>assets/pro-language.png" alt="Example Pro Language">
+                    <!-- <p class="cf7ic-pro-p">&#9733; Get CAPTCHA messages in German, Spanish, Dutch and more!</p>
+                    <img class="cf7ic-example" src="<?php //echo plugin_dir_url(__FILE__); ?>assets/pro-language.png" alt="Example Pro Language"> -->
                     <p class="cf7ic-pro-p">&#9733; Get full customization for icons and messages!</p>
                     <img class="cf7ic-example" src="<?php echo plugin_dir_url(__FILE__); ?>assets/pro-color.png" alt="Example Pro Color">
                     <p class="cf7ic-pro-p">&#9733; Stronger spam protection with new icons appearing after a failed selection!</p>
