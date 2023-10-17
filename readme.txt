@@ -1,10 +1,10 @@
-=== Contact Form 7 Image CAPTCHA, WPForms Image CAPTCHA, Contact Form 7 Spam Image CAPTCHA, WPForms Spam Image CAPTCHA, GDPR ===
+=== Contact Form 7 Image CAPTCHA, WPForms Image CAPTCHA, Form Spam Image CAPTCHA, GDPR ===
 Contributors: hookandhook
 Tags: Contact Form 7, Spam, CAPTCHA, GDPR, WPForms
 Requires at least: 4.7
 Requires PHP: 7.0
 Tested up to: 6.3
-Stable tag: 3.3.8
+Stable tag: 3.3.9
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,13 +12,16 @@ Adds an Image CAPTCHA to Contact Form 7 and WPForms, GDPR ready, perfect WPForms
 
 == Description ==
 
-Add an SVG image captcha and honeypot to your Contact Form 7 or WPForms form. This CAPTCHA is GDPR compliant and becuase the images are inline SVG's, this plugin will not slow down your site with additional header requests like Google's ReCAPTCHA and respects your users privacy.
+Add an SVG image captcha and honeypot to your Contact Form 7 or WPForms form. Based on our interpretation this CAPTCHA plugin is GDPR compliant because the images are inline SVGs and no download of external resources happens, in addition no cookies or other storing mechanisms are used on the user's device, this plugin will not slow down your site with additional header requests like Google's ReCAPTCHA and respects your users privacy.
 
 = Directions [PLEASE READ] =
 Contact Form 7:
 Add the shortcode [cf7ic] to the form editor where you want the CAPTCHA to appear.
 
 You can hide the CAPTCHA until a user interacts with the form, by adding "toggle" to the shortcode: [cf7ic "toggle"]
+
+WPForms:
+Just activate the CAPTCHA for WPForms on the plugin's settings page.
 
 **Like the plugin?**
 **Please consider leaving a review.**
@@ -29,10 +32,9 @@ As of version 3.2.0, **Contact Form 7 Conditional Fields** is now fully supporte
 Get even better spam protection with the All-in-one Image CAPTCHA Pro version of this plugin which includes additional options to improve spam protection, options to control the look and style of the CAPTCHA and messages, additional forms support including login screens, gravity forms, WooCommerce and more. 
 
 **PRO Demo**
-See the Pro version in action on my <a href="https://wpimagecaptcha.com/contact/" target="_blank">Contact page</a>. You can also check out my <a href="https://www.youtube.com/channel/UCZznQBUawR-YqPBW8JjXzcw" target="_blank">YouTube channel</a> for instructional videos and demos.
+See the Pro version in action on my <a href="https://wpimagecaptcha.com/contact/?utm_source=wp_readme&utm_medium=wp_readme&wp_campaign=readme" target="_blank">contact page</a>.
 
-
-Check out our <a href="https://wpimagecaptcha.com/downloads/pro-plugin/" target="_blank">pro version</a> for more details.
+Check out our <a href="https://wpimagecaptcha.com/downloads/pro-plugin/?utm_source=wp_readme&utm_medium=wp_readme&wp_campaign=readme" target="_blank">pro version</a> for more details.
 
 **PRO Features:**
 
@@ -60,7 +62,7 @@ Check out our <a href="https://wpimagecaptcha.com/downloads/pro-plugin/" target=
 * Change the box from full width to content width
 * jQuery free on the front end
 
-<a href="https://wpimagecaptcha.com/downloads/pro-plugin/" target="_blank">Go Pro!</a>
+<a href="https://wpimagecaptcha.com/downloads/pro-plugin/?utm_source=wp_readme&utm_medium=wp_readme&wp_campaign=readme" target="_blank">Go Pro!</a>
 
 == Installation ==
 
@@ -105,6 +107,9 @@ If the styling does not look right, you may need to clear your browser cache. If
 3. Pro version settings page
 
 == Changelog ==
+= 3.3.9 [10/17/2023] =
+* Language changes
+
 = 3.3.8 [09/28/2023] =
 * Add Danish language files
 

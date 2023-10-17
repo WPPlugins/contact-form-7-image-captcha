@@ -3,7 +3,7 @@
  * Plugin Name:  WP Image CAPTCHA
  * Plugin URI:   https://wpimagecaptcha.com/
  * Description:  Adds an image CAPTCHA to your "Contact Form 7" and "WPForms" forms.
- * Version:      3.3.8
+ * Version:      3.3.9
  * Author:       WP Image CAPTCHA
  * Author URI:   https://wpimagecaptcha.com/
  * License:      GNU General Public License v2
@@ -76,13 +76,25 @@ function cf7ic_settings_cb(){ ?>
                         </tr>
                     </table>
                     <div class="cf7ic-separator"></div>
+
+                    <h3><img class="cf7ic-form-icons" src="<?php echo plugin_dir_url(__FILE__); ?>assets/star.svg" alt="Review icon"> Review</h3>
+                    <p>Please share some love and leave a positive review if you like the plugin.</p>
+                    <p>Please prove you are human by selecting the 5 star rating 😉</p>
+                    <a target="_blank" class="button-primary cf7ic-btn-primary" href="https://wordpress.org/support/plugin/contact-form-7-image-captcha/reviews/#new-post">Rate NOW</a>
                 </div>
 
                 <div class="cf7ic-wrapper">
                     <h3><img class="cf7ic-form-icons" src="<?php echo plugin_dir_url(__FILE__); ?>assets/icon-cf7ic.svg" alt="Contact Form 7 icon"> Upgrade to PRO</h3>
-                    <!-- <p class="cf7ic-pro-p">&#9733; Get CAPTCHA messages in German, Spanish, Dutch and more!</p>
-                    <img class="cf7ic-example" src="<?php //echo plugin_dir_url(__FILE__); ?>assets/pro-language.png" alt="Example Pro Language"> -->
+
+                    <?php
+                    $all_languages = return_all_languages_status();
+                    $text = $all_languages === 'on' ? '&#9733; Get CAPTCHA messages also for WPForms in German, Spanish, Dutch and more!' : '&#9733; Get CAPTCHA messages in German, Spanish, Dutch and more!';
+                    ?>
+                    <p class="cf7ic-pro-p"><?php echo $text; ?></p>
+                    <img class="cf7ic-example" src="<?php echo plugin_dir_url(__FILE__); ?>assets/pro-language.png" alt="Example Pro Language">
+
                     <p class="cf7ic-pro-p">&#9733; Get full customization for icons and messages!</p>
+                    <img class="cf7ic-example" src="<?php echo plugin_dir_url(__FILE__); ?>assets/pro-new-colors.png" alt="Example Pro New Colors">
                     <img class="cf7ic-example" src="<?php echo plugin_dir_url(__FILE__); ?>assets/pro-color.png" alt="Example Pro Color">
                     <p class="cf7ic-pro-p">&#9733; Stronger spam protection with new icons appearing after a failed selection!</p>
                     <img class="cf7ic-example cf7ic-example-spam" src="<?php echo plugin_dir_url(__FILE__); ?>assets/pro-spam.svg" alt="Example Pro Spam Protection">
@@ -108,6 +120,7 @@ function cf7ic_register_settings() {
 
 /**
  * Redirect after plugin activation
+ * See: https://developer.wordpress.org/reference/functions/register_activation_hook/#process-flow
  */
 register_activation_hook(__FILE__, 'cf7ic_plugin_activate');
 function cf7ic_plugin_activate() {
@@ -118,6 +131,8 @@ add_action('admin_init', 'cf7ic_plugin_redirect');
 function cf7ic_plugin_redirect() {
     if (get_option('cf7ic_plugin_do_activation_redirect', false)) {
         delete_option('cf7ic_plugin_do_activation_redirect');
+
+        cf7ic_set_timestamp();
 
         if (!isset($_GET['activate-multi'])) {
             wp_redirect("admin.php?page=cf7ic_settings_menu");
@@ -152,20 +167,23 @@ function cf7ic_register_style() {
  */
 function var_error_log($object = null) {
     try {
-        $pluginlog = plugin_dir_path(__FILE__) . 'debug.log';
+        $pluginlog = plugin_dir_path(__FILE__).'debug.log';
 
         ob_start();
-        var_dump($object);
+        var_dump( $object );
         $contents = ob_get_contents();
         ob_end_clean();
-        error_log($contents, 3, $pluginlog);
+    
+        $date   = new DateTime();
+        $date_string = $date->format('Y-m-d H:i:s');
+    
+        error_log( $date_string . ' ' . $contents , 3, $pluginlog );
     } catch(\Error $e) {}
 }
 
 /**
  * Set timestamp within options table
  */
-add_action('init', 'cf7ic_set_timestamp');
 function cf7ic_set_timestamp() {
     $cf7ic_timestamp = get_option('cf7ic_timestamp', false);
 
