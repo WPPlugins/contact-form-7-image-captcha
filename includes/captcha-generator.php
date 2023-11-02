@@ -2,7 +2,7 @@
 /**
  * Frontend: WPForms generate icons and text
  */
-function cf7ic_generate_CAPTCHA()
+function cf7ic_generate_CAPTCHA_dup()
 {
     global $wpdb;
 
@@ -64,7 +64,7 @@ function cf7ic_generate_CAPTCHA()
 
     // Save key-secrets pair to database
     $wpdb->insert(
-        ai1ic_table_name(),
+        ai1ic_table_name_dup(),
         array(
             'ai1ic_key' => $kc_human,
             'ai1ic_secrets' => json_encode($secrets),
