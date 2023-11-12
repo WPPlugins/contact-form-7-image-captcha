@@ -3,8 +3,8 @@ Contributors: hookandhook
 Tags: Contact Form 7, Spam, CAPTCHA, GDPR, WPForms
 Requires at least: 4.7
 Requires PHP: 7.0
-Tested up to: 6.3
-Stable tag: 3.3.10
+Tested up to: 6.4
+Stable tag: 3.3.11
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -74,9 +74,20 @@ Check out our <a href="https://wpimagecaptcha.com/downloads/pro-plugin/?utm_sour
 
 = Why is the image CAPTCHA showing the wrong language? =
 
-Please be informed that only our Pro version supports other languages than English.
+Due to continues language issues:
+* The support forum of this plugin is full of it
+* Many more support issues landed in our email inbox
 
-Contact Form 7 sets your form language based upon your sites language settings. If you created your form when it was set to English, then the CAPTCHA will appear in English, this can be corrected by re-creating the form while your primary language is set in your sites settings, or you can try using a plugin like Contact Form 7 Multilingual or Contact Form 7 Polylang extension.
+Most of these issues were out of our control:
+* Wrong CF7 or WP setup
+* No or partial translation on tranlate.wordpress.org
+
+Therefore we decided to stop supporting language translation (only for NEW USERS!) and everything is desplayed in English starting from 21. October 2023 in the free version.
+To keep a fair balance between free and paid features, the support for WPForm was moved into the free version, which used to be a paid feature.
+
+The paid version does not use transate.wordpress.org instead the user can choose their own texts.
+
+Users who installed the plugin pre 21. October 2023 are not forced to switch to the paid version. Everything should stay the same for them.
 
 = How do you add the image CAPTCHA to the Contact Form 7 forms? =
 
@@ -107,6 +118,9 @@ If the styling does not look right, you may need to clear your browser cache. If
 3. PRO plugin
 
 == Changelog ==
+= 3.3.11 [11/10/2023] =
+* Fix CF7 toggle function side effects for WPBakery
+
 = 3.3.10 [10/29/2023] =
 * Fix table creation bug + fix function name bug when pro plugin activated
 

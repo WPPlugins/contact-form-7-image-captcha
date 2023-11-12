@@ -3,7 +3,7 @@
  * Plugin Name:  WP Image CAPTCHA
  * Plugin URI:   https://wpimagecaptcha.com/
  * Description:  Adds an image CAPTCHA to your "Contact Form 7" and "WPForms" forms.
- * Version:      3.3.10
+ * Version:      3.3.11
  * Author:       WP Image CAPTCHA
  * Author URI:   https://wpimagecaptcha.com/
  * License:      GNU General Public License v2
@@ -165,7 +165,7 @@ function cf7ic_register_style() {
 /**
  * Helper function for debugging / logging
  */
-function var_error_log($object = null) {
+function wpic_log($object = null) {
     try {
         $pluginlog = plugin_dir_path(__FILE__).'debug.log';
 

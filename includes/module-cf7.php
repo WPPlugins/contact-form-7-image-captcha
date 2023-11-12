@@ -136,18 +136,19 @@ function cf7ic_toggle()
         document.addEventListener("focusin", cf7ic_display);
 
         function cf7ic_display(event){
-            if(event.target.form.querySelector(".cf7ic-toggle")) {
+            if(event.target.form && event.target.form.querySelector(".cf7ic-toggle")) {
                 event.target.form.querySelector(".captcha-image").style.display = "block";
             }
         }
 
         document.addEventListener( "wpcf7mailsent", function( event ) {
-            event.target.querySelector(".captcha-image").style.display = "none";
-            document.activeElement.blur();
+            if (event.target.querySelector(".captcha-image")) {
+                event.target.querySelector(".captcha-image").style.display = "none";
+                document.activeElement.blur();
+            }
         }, false );
     </script>';
 }
-;
 
 /**
  * Backend: CF7 custom validator
