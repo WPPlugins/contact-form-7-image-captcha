@@ -4,7 +4,7 @@ Tags: Contact Form 7, Spam, CAPTCHA, GDPR, WPForms
 Requires at least: 4.7
 Requires PHP: 7.0
 Tested up to: 6.4
-Stable tag: 3.3.11
+Stable tag: 3.3.12
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -72,22 +72,32 @@ Check out our <a href="https://wpimagecaptcha.com/downloads/pro-plugin/?utm_sour
 
 == Frequently Asked Questions ==
 
-= Why is the image CAPTCHA showing the wrong language? =
+= Language issues? =
 
-Due to continues language issues:
-* The support forum of this plugin is full of it
-* Many more support issues landed in our email inbox
+If either only parts of the CAPTCHA text is translated, or everything is displayed in English, please read through the following possible causes and how to fix them.
 
-Most of these issues were out of our control:
-* Wrong CF7 or WP setup
-* No or partial translation on tranlate.wordpress.org
+**1 Translation missing**
+All plugins within the wordpress.org repository are translated by the translate.wordpress.org community.
+Maybe your language set is not fully translated or not translated at all, see:
+https://translate.wordpress.org/projects/wp-plugins/contact-form-7-image-captcha/
 
-Therefore we decided to stop supporting language translation (only for NEW USERS!) and everything is desplayed in English starting from 21. October 2023 in the free version.
-To keep a fair balance between free and paid features, the support for WPForm was moved into the free version, which used to be a paid feature.
+*In this case, you have the following options:*
+1. Contribute to the translate.wordpress.org community and translate your language
+2. Use another plugin to create your own local translation
+3. Purchase the WP Image CAPTCHA PRO plugin which offers the possibility to choose your own messages without relying on any external translation - <a href="https://wpimagecaptcha.com/downloads/pro-plugin/?utm_source=wp_readme&utm_medium=wp_readme&wp_campaign=readme" target="_blank">Go Pro!</a>
 
-The paid version does not use transate.wordpress.org instead the user can choose their own texts.
+**2 Update WordPress translations**
+You might face the situation that your language pack is completely translated on translate.wordpress.org but the translation still might not work as expected.
 
-Users who installed the plugin pre 21. October 2023 are not forced to switch to the paid version. Everything should stay the same for them.
+*In this case, you have the following options:*
+1. Update your language packs via: WP Admin > Dashboard > Updates > Translations > Update Translations
+
+**3 Contact Form 7 language settings**
+Contact Form 7 saves a meta variable for the language of each respective form and this is being done when you FIRST save the form. 
+
+*In this case, you have the following options:*
+1. Change the variable via the WordPress database directly (look for the post ID of the respective form in the postmeta table and there’ll be a “_locale” option).
+2. Make sure to change the language in your WordPress backend to your desired target language and then simply re-create the CF7 form.
 
 = How do you add the image CAPTCHA to the Contact Form 7 forms? =
 
@@ -118,6 +128,9 @@ If the styling does not look right, you may need to clear your browser cache. If
 3. PRO plugin
 
 == Changelog ==
+= 3.3.12 [11/13/2023] =
+* Language changes
+
 = 3.3.11 [11/10/2023] =
 * Fix CF7 toggle function side effects for WPBakery
 

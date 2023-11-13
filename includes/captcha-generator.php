@@ -8,16 +8,46 @@ function cf7ic_generate_CAPTCHA_dup()
 
     // Create icons and choose 3 icons and one answer
     $captchas = array(
-        'heart' => "fa-heart",
-        'house' => "fa-home",
-        'star' => "fa-star",
-        'car' => "fa-car",
-        'cup' => "fa-coffee",
-        'flag' => "fa-flag",
-        'key' => "fa-key",
-        'truck' => "fa-truck",
-        'tree' => "fa-tree",
-        'plane' => "fa-plane"
+        'heart' => [
+            'icon' => 'fa-heart',
+            'title' => __('heart', 'contact-form-7-image-captcha')
+        ],
+        'house' => [
+            'icon' => 'fa-home',
+            'title' => __('house', 'contact-form-7-image-captcha')
+        ],
+        'star' => [
+            'icon' => 'fa-star',
+            'title' => __('star', 'contact-form-7-image-captcha')
+        ],
+        'car' => [
+            'icon' => 'fa-car',
+            'title' => __('car', 'contact-form-7-image-captcha')
+        ],
+        'cup' => [
+            'icon' => 'fa-coffee',
+            'title' => __('cup', 'contact-form-7-image-captcha')
+        ],
+        'flag' => [
+            'icon' => 'fa-flag',
+            'title' => __('flag', 'contact-form-7-image-captcha')
+        ],
+        'key' => [
+            'icon' => 'fa-key',
+            'title' => __('key', 'contact-form-7-image-captcha')
+        ],
+        'truck' => [
+            'icon' => 'fa-truck',
+            'title' => __('truck', 'contact-form-7-image-captcha')
+        ],
+        'tree' => [
+            'icon' => 'fa-tree',
+            'title' => __('tree', 'contact-form-7-image-captcha')
+        ],
+        'plane' => [
+            'icon' => 'fa-plane',
+            'title' => __('plane', 'contact-form-7-image-captcha')
+        ]
     );
 
     $choice = array_rand($captchas, 3);
@@ -35,12 +65,12 @@ function cf7ic_generate_CAPTCHA_dup()
     $inner = '<span class="wpcf7-form-control-wrap kc_captcha" data-name="kc_captcha"><span class="wpcf7-form-control wpcf7-cf7ic">';
     $inner .= '<span class="captcha-image cf7ic-style1" style="border:none;">';
     $inner .= '<span class="cf7ic_instructions">';
-    $image = '<span>' . $choice[$human] . '</span>';
-    $inner .= sprintf('Please prove you are human by selecting the' . ' %s.', $image);
+    $image = '<span>' . $choices[$choice[$human]]['title'] . '</span>';
+    $inner .= sprintf(esc_html__('Please prove you are human by selecting the', 'contact-form-7-image-captcha') . ' %s.', $image);
     $inner .= '<span class="cf7ic-icon-wrapper">';
 
     $i = -1;
-    foreach ($choices as $title => $image) {
+    foreach ($choices as $title => $iconSet) {
         $i++;
         $rand_string = cf7ic_random_sring_generator(20);
         if ($i == $human) {
@@ -51,7 +81,7 @@ function cf7ic_generate_CAPTCHA_dup()
             $secrets[$title] = hash('sha256', NONCE_KEY . $rand_string);
         }
 
-        $icon = '<i class="fa ' . $image . '"></i>';
+        $icon = '<i class="fa ' . $iconSet['icon'] . '"></i>';
         $inner .= '<label><input type="radio" name="kc_captcha" value="' . $value . '" />' . $icon . '</label>';
     }
 

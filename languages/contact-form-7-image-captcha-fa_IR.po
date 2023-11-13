@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Contact Form 7 Image Captcha 1.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-10-08 12:46-0700\n"
-"PO-Revision-Date: 2023-09-22 08:43+0000\n"
+"PO-Revision-Date: 2023-11-13 06:45+0000\n"
 "Last-Translator: Phoenix.bg <phoenix.bg@gmail.com>\n"
 "Language-Team: Persian\n"
 "Language: fa_IR\n"
@@ -18,7 +18,7 @@ msgstr ""
 "X-Poedit-SearchPath-0: .\n"
 "X-Loco-Parser: loco_parse_po"
 
-#: includes/module-cf7.php:58
+#: includes/module-cf7.php:36
 msgid "."
 msgstr "."
 
@@ -26,27 +26,27 @@ msgstr "."
 msgid "Adds an image CAPTCHA to your \"Contact Form 7\" and \"WPForms\" forms."
 msgstr ""
 
-#: includes/module-cf7.php:29
+#: includes/captcha-generator.php:25 includes/module-cf7.php:28
 #| msgid "Car"
 msgid "car"
 msgstr "ماشین"
 
-#: includes/module-cf7.php:30
+#: includes/captcha-generator.php:29 includes/module-cf7.php:29
 #| msgid "Cup"
 msgid "cup"
 msgstr "فنجان"
 
-#: includes/module-cf7.php:31
+#: includes/captcha-generator.php:33 includes/module-cf7.php:30
 #| msgid "Flag"
 msgid "flag"
 msgstr "پرچم"
 
-#: includes/module-cf7.php:26
+#: includes/captcha-generator.php:13 includes/module-cf7.php:25
 #| msgid "Heart"
 msgid "heart"
 msgstr "قلب"
 
-#: includes/module-cf7.php:27
+#: includes/captcha-generator.php:17 includes/module-cf7.php:26
 #| msgid "House"
 msgid "house"
 msgstr "خانه"
@@ -56,40 +56,48 @@ msgstr "خانه"
 msgid "https://wpimagecaptcha.com/"
 msgstr ""
 
-#: includes/module-cf7.php:32
+#: includes/captcha-generator.php:37 includes/module-cf7.php:31
 #| msgid "Key"
 msgid "key"
 msgstr "کلید"
 
-#: includes/module-cf7.php:35
+#: includes/captcha-generator.php:49 includes/module-cf7.php:34
 #| msgid "Plane"
 msgid "plane"
 msgstr "هواپیما"
 
-#: includes/module-cf7.php:56
+#: includes/captcha-generator.php:69 includes/module-cf7.php:35
 #| msgid "Please prove you are human by selecting the "
 msgid "Please prove you are human by selecting the"
 msgstr "تایید کنید که ربات نیستید با انتخاب"
 
-#: includes/module-cf7.php:126
+#: includes/module-cf7.php:142 includes/module-wpforms.php:34
 msgid "Please select an icon."
 msgstr "یک نماد انتخاب کنید"
 
-#: includes/module-cf7.php:121
+#: includes/module-cf7.php:137 includes/module-wpforms.php:32
 msgid "Please select the correct icon."
 msgstr "لطفا نماد درست را انتخاب کنید"
 
-#: includes/module-cf7.php:28
+#: includes/captcha-generator.php:21 includes/module-cf7.php:27
 #| msgid "Star"
 msgid "star"
 msgstr "ستاره"
 
-#: includes/module-cf7.php:34
+#: includes/module-wpforms.php:30
+msgid "The captcha was incorrect. Please reload the page."
+msgstr "کپچا نادرست بود. لطفا صفحه را دوباره بارگذاری کنید."
+
+#: includes/module-wpforms.php:36
+msgid "This message has been marked as spam."
+msgstr "این پیام به عنوان هرزنامه علامت گذاری شده است."
+
+#: includes/captcha-generator.php:45 includes/module-cf7.php:33
 #| msgid "Tree"
 msgid "tree"
 msgstr "درخت"
 
-#: includes/module-cf7.php:33
+#: includes/captcha-generator.php:41 includes/module-cf7.php:32
 #| msgid "Truck"
 msgid "truck"
 msgstr "کامیون"

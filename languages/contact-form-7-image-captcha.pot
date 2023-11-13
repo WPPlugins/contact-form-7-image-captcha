@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WP Image CAPTCHA\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-09-22 08:32+0000\n"
+"POT-Creation-Date: 2023-11-13 06:33+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: \n"
@@ -16,7 +16,7 @@ msgstr ""
 "X-Loco-Version: 2.6.6; wp-6.3.1\n"
 "X-Domain: contact-form-7-image-captcha"
 
-#: includes/module-cf7.php:58
+#: includes/module-cf7.php:36
 msgid "."
 msgstr ""
 
@@ -24,23 +24,23 @@ msgstr ""
 msgid "Adds an image CAPTCHA to your \"Contact Form 7\" and \"WPForms\" forms."
 msgstr ""
 
-#: includes/module-cf7.php:29
+#: includes/captcha-generator.php:25 includes/module-cf7.php:28
 msgid "car"
 msgstr ""
 
-#: includes/module-cf7.php:30
+#: includes/captcha-generator.php:29 includes/module-cf7.php:29
 msgid "cup"
 msgstr ""
 
-#: includes/module-cf7.php:31
+#: includes/captcha-generator.php:33 includes/module-cf7.php:30
 msgid "flag"
 msgstr ""
 
-#: includes/module-cf7.php:26
+#: includes/captcha-generator.php:13 includes/module-cf7.php:25
 msgid "heart"
 msgstr ""
 
-#: includes/module-cf7.php:27
+#: includes/captcha-generator.php:17 includes/module-cf7.php:26
 msgid "house"
 msgstr ""
 
@@ -49,35 +49,43 @@ msgstr ""
 msgid "https://wpimagecaptcha.com/"
 msgstr ""
 
-#: includes/module-cf7.php:32
+#: includes/captcha-generator.php:37 includes/module-cf7.php:31
 msgid "key"
 msgstr ""
 
-#: includes/module-cf7.php:35
+#: includes/captcha-generator.php:49 includes/module-cf7.php:34
 msgid "plane"
 msgstr ""
 
-#: includes/module-cf7.php:56
+#: includes/captcha-generator.php:69 includes/module-cf7.php:35
 msgid "Please prove you are human by selecting the"
 msgstr ""
 
-#: includes/module-cf7.php:126
+#: includes/module-cf7.php:142 includes/module-wpforms.php:34
 msgid "Please select an icon."
 msgstr ""
 
-#: includes/module-cf7.php:121
+#: includes/module-cf7.php:137 includes/module-wpforms.php:32
 msgid "Please select the correct icon."
 msgstr ""
 
-#: includes/module-cf7.php:28
+#: includes/captcha-generator.php:21 includes/module-cf7.php:27
 msgid "star"
 msgstr ""
 
-#: includes/module-cf7.php:34
+#: includes/module-wpforms.php:30
+msgid "The captcha was incorrect. Please reload the page."
+msgstr ""
+
+#: includes/module-wpforms.php:36
+msgid "This message has been marked as spam."
+msgstr ""
+
+#: includes/captcha-generator.php:45 includes/module-cf7.php:33
 msgid "tree"
 msgstr ""
 
-#: includes/module-cf7.php:33
+#: includes/captcha-generator.php:41 includes/module-cf7.php:32
 msgid "truck"
 msgstr ""
 

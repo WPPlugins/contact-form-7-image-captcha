@@ -27,13 +27,13 @@ function ai1ic_wpforms_validation_dup($entry, $form_data)
     $kc_key = isset($_POST['kc_key']) ? trim($_POST['kc_key']) : ''; // Get original key value
 
     if (!ai1ic_get_database_entry_dup($kc_key)) { // If record doesn't exist, form failed 
-        wpforms()->process->errors[$form_data['id']]['footer'] = esc_html('The captcha was incorrect. Please reload the page.');
+        wpforms()->process->errors[$form_data['id']]['footer'] = esc_html__('The captcha was incorrect. Please reload the page.', 'contact-form-7-image-captcha');
     } else if (!empty($kc_val1) && $kc_val1 != hash('sha256', NONCE_KEY . $kc_key)) {
-        wpforms()->process->errors[$form_data['id']]['footer'] = esc_html('Please select the correct icon.');
+        wpforms()->process->errors[$form_data['id']]['footer'] = esc_html__('Please select the correct icon.', 'contact-form-7-image-captcha');
     } else if (empty($kc_val1)) {
-        wpforms()->process->errors[$form_data['id']]['footer'] = esc_html('Please select an icon.');
+        wpforms()->process->errors[$form_data['id']]['footer'] = esc_html__('Please select an icon.', 'contact-form-7-image-captcha');
     } else if (!empty($kc_val2)) {
-        wpforms()->process->errors[$form_data['id']]['footer'] = esc_html('This message has been marked as spam.');
+        wpforms()->process->errors[$form_data['id']]['footer'] = esc_html__('This message has been marked as spam.', 'contact-form-7-image-captcha');
     } else { // Delete used key from database
         $wpdb->delete(ai1ic_table_name_dup(), array('ai1ic_key' => $kc_key));
     }    

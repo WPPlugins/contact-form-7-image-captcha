@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: 2015-08-03 07:55-0700\n"
-"PO-Revision-Date: 2023-09-22 08:41+0000\n"
+"PO-Revision-Date: 2023-11-13 06:41+0000\n"
 "Last-Translator: \n"
 "Language-Team: Spanish (Spain)\n"
 "Language: es_ES\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "X-Loco-Version: 2.6.6; wp-6.3.1"
 
-#: includes/module-cf7.php:58
+#: includes/module-cf7.php:36
 msgid "."
 msgstr "."
 
@@ -23,27 +23,27 @@ msgstr "."
 msgid "Adds an image CAPTCHA to your \"Contact Form 7\" and \"WPForms\" forms."
 msgstr ""
 
-#: includes/module-cf7.php:29
+#: includes/captcha-generator.php:25 includes/module-cf7.php:28
 #| msgid "Car"
 msgid "car"
 msgstr " el coche"
 
-#: includes/module-cf7.php:30
+#: includes/captcha-generator.php:29 includes/module-cf7.php:29
 #| msgid "Cup"
 msgid "cup"
 msgstr " la copa"
 
-#: includes/module-cf7.php:31
+#: includes/captcha-generator.php:33 includes/module-cf7.php:30
 #| msgid "Flag"
 msgid "flag"
 msgstr " la bandera"
 
-#: includes/module-cf7.php:26
+#: includes/captcha-generator.php:13 includes/module-cf7.php:25
 #| msgid "Heart"
 msgid "heart"
 msgstr " el corazón"
 
-#: includes/module-cf7.php:27
+#: includes/captcha-generator.php:17 includes/module-cf7.php:26
 #| msgid "House"
 msgid "house"
 msgstr " la casa"
@@ -53,39 +53,47 @@ msgstr " la casa"
 msgid "https://wpimagecaptcha.com/"
 msgstr ""
 
-#: includes/module-cf7.php:32
+#: includes/captcha-generator.php:37 includes/module-cf7.php:31
 #| msgid "Key"
 msgid "key"
 msgstr " la tecla"
 
-#: includes/module-cf7.php:35
+#: includes/captcha-generator.php:49 includes/module-cf7.php:34
 #| msgid "Plane"
 msgid "plane"
 msgstr " el avión"
 
-#: includes/module-cf7.php:56
+#: includes/captcha-generator.php:69 includes/module-cf7.php:35
 msgid "Please prove you are human by selecting the"
 msgstr "Por favor demuestra que eres humano, selecciona"
 
-#: includes/module-cf7.php:126
+#: includes/module-cf7.php:142 includes/module-wpforms.php:34
 msgid "Please select an icon."
 msgstr "Seleccione un icono."
 
-#: includes/module-cf7.php:121
+#: includes/module-cf7.php:137 includes/module-wpforms.php:32
 msgid "Please select the correct icon."
 msgstr "Seleccione el icono correcto."
 
-#: includes/module-cf7.php:28
+#: includes/captcha-generator.php:21 includes/module-cf7.php:27
 #| msgid "Star"
 msgid "star"
 msgstr " la estrella"
 
-#: includes/module-cf7.php:34
+#: includes/module-wpforms.php:30
+msgid "The captcha was incorrect. Please reload the page."
+msgstr "El captcha era incorrecto. Por favor, vuelva a cargar la página."
+
+#: includes/module-wpforms.php:36
+msgid "This message has been marked as spam."
+msgstr "Este mensaje ha sido marcado como spam."
+
+#: includes/captcha-generator.php:45 includes/module-cf7.php:33
 #| msgid "Tree"
 msgid "tree"
 msgstr " el árbol"
 
-#: includes/module-cf7.php:33
+#: includes/captcha-generator.php:41 includes/module-cf7.php:32
 #| msgid "Truck"
 msgid "truck"
 msgstr " el camión"
