@@ -4,7 +4,7 @@ Tags: Contact Form 7, Spam, CAPTCHA, GDPR, WPForms
 Requires at least: 4.7
 Requires PHP: 7.0
 Tested up to: 6.6
-Stable tag: 3.3.16
+Stable tag: 3.3.17
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -108,20 +108,16 @@ In fact, there is an <a href="https://wpml.org/plugin/wp-image-captcha/" target=
 Please follow those steps:
 1. Install CF7 and our plugin
 2. Install WPML plugin and the CF7 Multilingual addon
-3. WP admin backend: Choose your desired language, via flag at the top menu e.g. German (see first screenshot below)
+3. WP admin backend: Choose your desired language, via flag at the top menu e.g. German (<a href="https://storage.googleapis.com/pubass/hookandhook/wpml-first-screenshot.png" target="_blank">see screenshot</a>)
 4. WP admin backend: Choose Contact > Contact Forms > Add New
 5. CF7: Translate the labels
-6. CF7: In the right white sidebar, choose Translations to e.g. English (see first screenshot below)
+6. CF7: In the right white sidebar, choose Translations to e.g. English (<a href="https://storage.googleapis.com/pubass/hookandhook/wpml-first-screenshot.png" target="_blank">see screenshot</a>)
 7. WPML: Translate the strings into e.g. English
 8. WPML: When finished click the green button: "Complete Translation"
 9. WP admin backend: Choose Pages > Add New Page
 10. WP page: Set the e.g. German title "Kontaktformular" and insert the Contact Form 7 shortcode
 11. WP page: Save as draft or publish page
-12. WP page: On the right, click: e.g. English + Translate (see second screenshot below)
-
-![WPML first screenshot](https://storage.googleapis.com/pubass/hookandhook/wpml-first-screenshot.png)
-
-![WPML second screenshot](https://storage.googleapis.com/pubass/hookandhook/wpml-second-screenshot.png)
+12. WP page: On the right, click: e.g. English + Translate (<a href="https://storage.googleapis.com/pubass/hookandhook/wpml-second-screenshot.png" target="_blank">see screenshot</a>)
 
 = How do you add the image CAPTCHA to the Contact Form 7 forms? =
 
@@ -152,6 +148,9 @@ If the styling does not look right, you may need to clear your browser cache. If
 3. PRO plugin
 
 == Changelog ==
+
+= 3.3.17 [08/09/2024] =
+* Update FAQ
 
 = 3.3.16 [08/09/2024] =
 * Update FAQ and tested up to 6.6
